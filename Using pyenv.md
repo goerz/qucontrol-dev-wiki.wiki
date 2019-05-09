@@ -22,17 +22,17 @@ Follow [`pyenv`'s installation instructions][pyenvinstall]
 
 *   Modify your `~/.bashrc` to set up the correct paths:
 
-    - near the top of your `.bashrc`, put
+    -   near the top of your `.bashrc`, put
 
-        export PYENV_ROOT=$HOME/.pyenv
-        export PATH=$PYENV_ROOT/bin:$PATH
+            export PYENV_ROOT=$HOME/.pyenv
+            export PATH=$PYENV_ROOT/bin:$PATH
 
-    - near the bottom of your `.bashrc`, put
+    -   near the bottom of your `.bashrc`, put
 
-        if [ -d $PYENV_ROOT ]; then
-            eval "$(pyenv init -)"
-        fi
-        export PATH=$HOME/bin:$PATH
+            if [ -d $PYENV_ROOT ]; then
+                eval "$(pyenv init -)"
+            fi
+            export PATH=$HOME/bin:$PATH
 
 *   Log out and in again, check that `pyenv versions` shows `system` as the active environment
 
