@@ -1,5 +1,3 @@
-# Using pyenv
-
 The [`pyenv`][pyenv] utility allows you to install any and all versions of Python in parallel in your Home directory. It has some overlap with [`conda`][conda], another way to install multiple versions of Python into your home directory. In fact, though, `conda` ([Miniconda][]/[Anaconda][]) is contained in `pyenv`, so you can get the best of both systems by installing them withing `pyenv`.
 
 ## Benefits of a `pyenv`-based workflow over a `conda`-based workflow

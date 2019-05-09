@@ -16,7 +16,7 @@ This wiki is a collection of information relevant to the developers of projects 
 
 ## Virtual Environments
 
-* [Using pyenv](UsingPyenv)
+* [Using pyenv](Using-pyenv)
 * Using Anaconda/Miniconda
 * Creating and managing project-specific virtual environments
 
