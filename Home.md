@@ -2,7 +2,7 @@ This wiki is a collection of information relevant to the developers of projects 
 
 ## Vim
 
-* Notable Vim Plugins
+* [Notable Vim Plugins](Notable-Vim-Plugins)
 * Vim Configuration Recommendations
 * Syntax and Style Checking ("Linting") in Vim
 
