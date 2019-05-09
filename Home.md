@@ -1,1 +1,62 @@
 This wiki is a collection of information relevant to the developers of projects associated with the [qucontrol organization](https://github.com/qucontrol).
+
+## Vim
+
+* Notable Vim Plugins
+* Vim Configuration Recommendations
+* Syntax and Style Checking ("Linting") in Vim
+
+## Git and Github
+
+* Useful Git Aliases
+* Branching Workflows
+* Committing Partial Changes
+* Github pages
+
+
+## Virtual Environments
+
+* Using pyenv
+* Using Anaconda/Miniconda
+
+
+## Testing
+
+* Using pytest
+* Continuous Integration with TravisCI and AppVeyor
+* Testing against Multiple Versions of Python with tox
+* Debugging Recommendations
+* Measuring Test Coverage
+
+## Documentation
+
+* Writing Good Documentation
+* RestructuredText Howtos
+* Docstring Styles
+* Docstring Best Practices
+* Sphinx Setup
+* API Generation
+* Intersphinx
+* ReadTheDocs
+* Doctr
+
+
+## Code Style
+
+* Black Code Style
+* Sorting Imports
+
+## Package Deployment
+
+* Python Project Creation with cookiecutter
+* Configuration Files in Python Packages
+* Package Versioning
+* Releasing to the Python Package Index (PyPI)
+
+## Jupyter Notebooks
+
+* Jupyter Notebooks and JupyterLab
+* Integrating Jupyter Notebooks in a Sphinx Documentation
+* Editing Notebooks in a Text Editor
+* Converting Notebooks
+* Version Control and Diffing Notebooks
