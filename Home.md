@@ -8,7 +8,7 @@ This wiki is a collection of information relevant to the developers of projects 
 
 ## Git and Github
 
-* Useful Git Aliases
+* [Useful Git Aliases](Useful-Git-Aliases)
 * Branching Workflows
 * Committing Partial Changes
 * Github pages
