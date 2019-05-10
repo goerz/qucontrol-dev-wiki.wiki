@@ -1,1 +1,1 @@
-This page is part of the [qucontrol](https://github.com/qucontrol) Developer's Wiki
+This page is part of the [qucontrol](https://github.com/qucontrol) [Developer's Wiki](Home)
