@@ -4,14 +4,12 @@ This wiki is a collection of information relevant to the developers of projects 
 
 * [Notable Vim Plugins](Notable-Vim-Plugins)
 * [Vim Configuration Recommendations](Vim-Configuration-Recommendations)
-* Syntax and Style Checking ("Linting") in Vim
 
 ## Git and Github
 
 * [Useful Git Aliases](Useful-Git-Aliases)
 * Branching Workflows
 * [Committing Partial Changes](Committing-Partial-Changes)
-* Github pages
 
 
 ## Virtual Environments
