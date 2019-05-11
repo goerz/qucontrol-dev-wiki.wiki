@@ -47,7 +47,7 @@ This wiki is a collection of information relevant to the developers of projects 
 
 ## Package Deployment
 
-* Python Project Creation with cookiecutter
+* [Python Project Creation with cookiecutter](Python-Project-Creation-with-cookiecutter)
 * Configuration Files in Python Packages
 * Package Versioning
 * Releasing to the Python Package Index (PyPI)
