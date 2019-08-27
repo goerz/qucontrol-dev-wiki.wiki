@@ -2,7 +2,7 @@ The [`pyenv`][pyenv] utility allows you to install any and all versions of Pytho
 
 ## Benefits of a `pyenv`-based workflow over a `conda`-based workflow
 
-* `pyenv` allows to have multiple versions of Python active *at the same time*. A lot of projects using [`tox`][] for testing rely on this. In contrast, `conda` has a specific Python version for each environment, and while you can create as many environments as you want (each with a different version of Python), only one environment can be active at a time.
+* `pyenv` allows to have multiple versions of Python active *at the same time*. A lot of projects using [`tox`][tox] for testing rely on this. In contrast, `conda` has a specific Python version for each environment, and while you can create as many environments as you want (each with a different version of Python), only one environment can be active at a time.
 * Virtual project environments created with `pyenv` are *much* smaller than conda environments
 * `pyenv` installs packages with `pip` exclusively, which means installing either the official pre-compiled [wheels][], or installing packages from source. Assuming you have all the necessary compilers and dependencies installed, this can avoid the crashes sometimes associated with binary incompatibilities in the (less standardized) conda packages. Current (2018) versions of [QuTiP][] are a particular problem.
 
